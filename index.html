@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MINTYSO LLC — Independent Mobile App Studio</title>
+  <meta
+    name="description"
+    content="MINTYSO LLC builds focused, modern mobile apps and games for iOS, iPadOS, and Android with seamless iCloud and Google cloud backups."
+  />
+  <meta name="theme-color" content="#0f1c17" />
+  <link rel="canonical" href="https://mintyso.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MINTYSO LLC" />
+  <meta property="og:url" content="https://mintyso.com/" />
+  <meta property="og:title" content="MINTYSO LLC — Independent Mobile App Studio" />
+  <meta property="og:description" content="MINTYSO LLC builds focused, modern mobile apps and games for iOS, iPadOS, and Android with seamless iCloud and Google cloud backups." />
+  <meta property="og:image" content="https://mintyso.com/assets/app-1.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark" aria-label="MINTYSO LLC Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M4 18V6L10 13L16 6V18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="19.5" cy="17.5" r="2.5" fill="currentColor" />
+          </svg>
+        </span>
+        <span>MINTYSO <span class="brand-llc">LLC</span></span>
+      </a>
+
+      <button
+        type="button"
+        id="mobile-menu-btn"
+        class="mobile-menu-btn"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <a href="#apps" class="nav-link">Apps</a>
+        <a href="#standards" class="nav-link">Cloud &amp; Ads</a>
+        <a href="#company" class="nav-link">Company</a>
+        <a href="privacy.html" class="nav-link">Privacy</a>
+        <a href="terms.html" class="nav-link">Terms</a>
+        <a href="support.html" class="nav-cta">App Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">MINTYSO LLC · Mobile Software Studio</p>
+          <h1 class="hero-title">Sharp, tactile apps built for everyday play and focus.</h1>
+          <p class="hero-lead">
+            MINTYSO LLC designs and publishes independent mobile apps and games for Apple and Google platforms—engineered for speed, clear design, and reliable cloud save backups across your devices.
+          </p>
+          <div class="hero-actions">
+            <a href="#apps" class="btn btn-primary">Explore Our Apps</a>
+            <a href="support.html" class="btn btn-secondary">Support &amp; Documentation</a>
+          </div>
+          <div class="hero-meta-strip">
+            <div class="meta-item">
+              <span class="meta-label">Legal Entity</span>
+              <span class="meta-value">MINTYSO LLC</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Platforms</span>
+              <span class="meta-value">iOS · iPadOS · Android</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Cloud Sync</span>
+              <span class="meta-value">Apple iCloud &amp; Google</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-stage" aria-label="Featured App Preview">
+          <div class="hero-stage-media">
+            <img
+              src="assets/app-1.jpg"
+              alt="Featured MINTYSO LLC mobile application interface on smartphone"
+            />
+          </div>
+          <div class="hero-stage-caption">
+            <div>
+              <h2>Featured Showcase</h2>
+              <p>Interactive screenshots &amp; preview video slots</p>
+            </div>
+            <button type="button" id="hero-preview-btn" class="btn btn-mint btn-sm">
+              Open Gallery
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- App Portfolio Showcase -->
+    <section id="apps" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Portfolio</p>
+            <h2 class="section-title">Apps by MINTYSO LLC</h2>
+            <p class="section-subtitle">
+              Select any title below to inspect screenshots, upcoming preview videos, platform availability, and cloud backup details.
+            </p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter apps by platform">
+            <button type="button" class="filter-btn is-active" data-platform-filter="all">All</button>
+            <button type="button" class="filter-btn" data-platform-filter="iOS">iOS</button>
+            <button type="button" class="filter-btn" data-platform-filter="iPadOS">iPadOS</button>
+            <button type="button" class="filter-btn" data-platform-filter="Android">Android</button>
+          </div>
+        </div>
+
+        <div id="apps-grid" class="apps-grid" aria-live="polite">
+          <!-- Dynamically populated from js/apps.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Cloud Backups & Advertising Transparency -->
+    <section id="standards" class="section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" style="color: var(--mint-bright);">Built With Clarity</p>
+            <h2 class="section-title">Your saves stay synced. Our data practices stay open.</h2>
+            <p class="section-subtitle">
+              Every MINTYSO LLC release clearly documents how cloud backups and ad-supported monetization work—with user controls built around Apple and Google platform standards.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-index">01 · CLOUD SYNC</span>
+            <h3>Apple iCloud &amp; Google Backups</h3>
+            <p>
+              Save progress and user preferences upload securely through Apple iCloud and Google backup services so you can switch devices or reinstall without losing your data.
+            </p>
+            <a href="privacy.html#cloud-backups" class="pillar-link">Read cloud backup details →</a>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-index">02 · ADVERTISING</span>
+            <h3>AdMob &amp; Ad Partner Transparency</h3>
+            <p>
+              To keep our apps free and accessible, MINTYSO LLC partners with Google AdMob and vetted ad networks. On iOS, tracking always respects Apple’s App Tracking Transparency (ATT) prompt.
+            </p>
+            <a href="privacy.html#advertising" class="pillar-link">Review advertising disclosures →</a>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-index">03 · SUPPORT</span>
+            <h3>Direct Developer Support</h3>
+            <p>
+              Questions about restoring an iCloud save, managing ad preferences, or reporting a bug? Reach the MINTYSO LLC team directly through our dedicated support portal.
+            </p>
+            <a href="support.html" class="pillar-link">Visit support portal →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company / Organization Verification Details -->
+    <section id="company" class="section">
+      <div class="container company-grid">
+        <div class="company-copy">
+          <p class="eyebrow">About the Company</p>
+          <h2 class="section-title" style="margin-bottom: 20px;">Independent craft, backed by MINTYSO LLC.</h2>
+          <p>
+            <strong>MINTYSO LLC</strong> is an independent software company focused on developing, publishing, and maintaining consumer mobile applications and interactive games across the Apple App Store and Google Play ecosystems.
+          </p>
+          <p>
+            We prioritize responsive native performance, thoughtful visual design, and straightforward privacy compliance—ensuring every application includes clear documentation, working support channels, and platform-native cloud backup integration.
+          </p>
+          <div class="hero-actions" style="margin-top: 28px; margin-bottom: 0;">
+            <a href="privacy.html" class="btn btn-secondary">Privacy Policy</a>
+            <a href="terms.html" class="btn btn-secondary">Terms of Service</a>
+          </div>
+        </div>
+
+        <aside class="entity-card" aria-label="Organization Information">
+          <h3>Company &amp; Developer Info</h3>
+          <dl class="entity-list">
+            <div class="entity-row">
+              <dt>Legal Entity Name</dt>
+              <dd>MINTYSO LLC</dd>
+            </div>
+            <div class="entity-row">
+              <dt>Official Website</dt>
+              <dd><a href="https://mintyso.com">https://mintyso.com</a></dd>
+            </div>
+            <div class="entity-row">
+              <dt>Primary Focus</dt>
+              <dd>Mobile Software &amp; Interactive App Publishing</dd>
+            </div>
+            <div class="entity-row">
+              <dt>Contact Email (Support &amp; Privacy)</dt>
+              <dd><a href="mailto:admin@mintyso.com">admin@mintyso.com</a></dd>
+            </div>
+            <div class="entity-row">
+              <dt>App Store Connect URLs</dt>
+              <dd>
+                <a href="support.html">Support</a> ·
+                <a href="privacy.html">Privacy Policy</a> ·
+                <a href="terms.html">Terms</a>
+              </dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- App Media Gallery Modal -->
+  <div id="app-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-app-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="modal-app-category" class="app-category" style="display: block; margin-bottom: 2px;"></span>
+          <h2 id="modal-app-title" style="margin: 0; font-family: var(--font-display); font-size: 1.5rem;"></h2>
+        </div>
+        <button type="button" id="modal-close-btn" class="modal-close" aria-label="Close app preview">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="media-tabs" role="tablist" aria-label="App media type">
+          <button type="button" class="media-tab is-active" data-media-tab="screenshots" role="tab">Screenshots</button>
+          <button type="button" class="media-tab" data-media-tab="video" role="tab">Preview Video</button>
+        </div>
+
+        <div id="modal-stage" class="modal-stage"></div>
+        <div id="modal-thumbs" class="modal-thumbs"></div>
+
+        <div class="modal-details-grid">
+          <div>
+            <h3 style="margin: 0 0 10px; font-family: var(--font-display);">Overview</h3>
+            <p id="modal-app-desc" style="margin: 0 0 16px; color: var(--ink-secondary);"></p>
+            <ul id="modal-app-highlights" class="app-highlights" style="margin-bottom: 0;"></ul>
+          </div>
+          <div id="modal-app-meta" class="modal-meta-box"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-mark" style="color: var(--ink-on-dark);">
+            <span class="brand-emblem" style="background: var(--mint-bright); color: var(--bg-dark);" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M4 18V6L10 13L16 6V18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="19.5" cy="17.5" r="2.5" fill="currentColor" />
+              </svg>
+            </span>
+            <span>MINTYSO <span class="brand-llc" style="color: var(--ink-on-dark-muted);">LLC</span></span>
+          </a>
+          <p>
+            Independent mobile software publisher crafting clean iOS, iPadOS, and Android apps backed by Apple iCloud and Google cloud saves.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html#apps">App Showcase</a></li>
+            <li><a href="index.html#standards">Cloud &amp; Ad Standards</a></li>
+            <li><a href="index.html#company">About MINTYSO LLC</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="support.html">Help Center &amp; FAQ</a></li>
+            <li><a href="support.html#contact-form">Contact Support</a></li>
+            <li><a href="mailto:admin@mintyso.com">admin@mintyso.com</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal &amp; Compliance</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="app-ads.txt">app-ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 MINTYSO LLC. All rights reserved.</span>
+        <span>Apple, iCloud, and App Store are trademarks of Apple Inc. Google and AdMob are trademarks of Google LLC.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/apps.js"></script>
+</body>
+</html>
