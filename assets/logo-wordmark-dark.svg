@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" role="img" aria-label="MINTYSO">
+  <defs>
+    <linearGradient id="mintyso-tile-d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4ADE9B" />
+      <stop offset="100%" stop-color="#22C984" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#mintyso-tile-d)" />
+  <path d="M15 15 L32 32 L49 15 L49 26 L32 43 L15 26 Z" fill="#0B2219" />
+  <path d="M15 32 L23.5 40.5 L23.5 49 L15 49 Z" fill="#0B2219" />
+  <path d="M49 32 L40.5 40.5 L40.5 49 L49 49 Z" fill="#0B2219" />
+  <text x="82" y="43" fill="#F4F7F5" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="33" font-weight="700" letter-spacing="1.8">MINTYSO</text>
+</svg>

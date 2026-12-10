@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="MINTYSO Logo Mark">
+  <defs>
+    <linearGradient id="mintyso-tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D3A29" />
+      <stop offset="100%" stop-color="#072117" />
+    </linearGradient>
+    <linearGradient id="mintyso-accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ADE9B" />
+      <stop offset="100%" stop-color="#22C984" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#mintyso-tile)" />
+  <path d="M15 15 L32 32 L49 15 L49 26 L32 43 L15 26 Z" fill="url(#mintyso-accent)" />
+  <path d="M15 32 L23.5 40.5 L23.5 49 L15 49 Z" fill="url(#mintyso-accent)" />
+  <path d="M49 32 L40.5 40.5 L40.5 49 L49 49 Z" fill="url(#mintyso-accent)" />
+</svg>
